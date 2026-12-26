@@ -61,8 +61,8 @@ const config = {
             position: 'left',
             label: 'ドキュメント',
           },
-          {to: '/v2/terms', label: '利用規約', position: 'left'},
-          {to: '/v2/privacy', label: 'プライバシーポリシー', position: 'left'},
+          {to: '/terms', label: '利用規約', position: 'left'},
+          {to: '/privacy', label: 'プライバシーポリシー', position: 'left'},
         ],
       },
       footer: {

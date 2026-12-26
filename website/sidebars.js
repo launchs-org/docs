@@ -11,9 +11,9 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: 'launchs(v2)',
+      label: '規約',
       collapsed: false,
-      items: ['v2/terms', 'v2/privacy'],
+      items: ['terms', 'privacy'],
     },
     {
       type: 'category',
