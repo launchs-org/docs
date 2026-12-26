@@ -9,7 +9,7 @@
 
 - `docs/intro.md` — トップページ
 - `docs/usage/` — 使い方ガイド(画像は `docs/usage/images/`)
-- `docs/v2/` — launchs(v2) の利用規約・プライバシーポリシー
+- `docs/terms.md`、`docs/privacy.md` — 利用規約・プライバシーポリシー
 
 main ブランチに `website/` を push すると、`.github/workflows/deploy-docs.yml` で GitHub Pages に公開されます。
 (リポジトリの Settings > Pages の Source を「GitHub Actions」にしておく必要があります。)
